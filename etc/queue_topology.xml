@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework-comment-queue:etc/topology.xsd">
+    <exchange name="rn.order.comment" type="topic" connection="amqp">
+        <binding id="RnOrderComment" topic="rn.order.comment"
+                 destinationType="queue" destination="rn.order.comment" />
+    </exchange>
+</config>

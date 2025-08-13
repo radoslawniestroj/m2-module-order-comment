@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:framework-comment-queue:etc/consumer.xsd">
+    <consumer name="rn.order.comment" queue="rn.order.comment" connection="amqp"
+              handler="Rn\OrderComment\Queue\Consumer\Comment::execute"/>
+</config>
